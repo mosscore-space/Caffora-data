@@ -78,6 +78,46 @@
    "updated": 1794582287875,
    "variety": "Arabica",
    "washStation": ""
+  },
+  {
+   "altFrom": 1800,
+   "altTo": "",
+   "altUnit": "m",
+   "bestBefore": "",
+   "country": "Panama",
+   "countryCode": "PAN",
+   "created": 1796113430207,
+   "dateType": "roast",
+   "farm": "Finca Deborah",
+   "finished": false,
+   "finishedAt": null,
+   "grams": 100,
+   "harvestDate": "",
+   "id": "mx4fk8fzbe9m57",
+   "name": "Iridescence Geisha: Commons × Walnuts",
+   "notes": [
+    {
+     "c": "Fruity",
+     "n": "mikan"
+    },
+    {
+     "c": "Green / Vegetative",
+     "n": "lemongrass"
+    },
+    {
+     "c": "Sour / Fermented",
+     "n": "shiro wine"
+    }
+   ],
+   "photo": "ef69afdeed355cfac1bc88cf401dfed8925b10d7",
+   "process": "Carbonic maceration",
+   "producer": "Jamison Savage",
+   "region": "Chiriquí",
+   "roast": "light",
+   "roastDate": "2026-11-10",
+   "updated": 1796113430207,
+   "variety": "Geisha",
+   "washStation": ""
   }
  ],
  "brews": [
@@ -299,9 +339,18 @@
  ],
  "lists": {
   "flavors": {
+   "Fruity": [
+    "mikan"
+   ],
+   "Green / Vegetative": [
+    "lemongrass"
+   ],
    "Other": [
     "Bright",
     "Smooth"
+   ],
+   "Sour / Fermented": [
+    "shiro wine"
    ],
    "Sweet": [
     "French vanilla",
@@ -309,7 +358,9 @@
    ]
   },
   "processes": [],
-  "varieties": []
+  "varieties": [
+   "Geisha"
+  ]
  },
  "schema": 1
 }
